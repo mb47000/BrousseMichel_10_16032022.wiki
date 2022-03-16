@@ -1,5 +1,5 @@
 ## Connexion
-* #### _En tant que_ visiteur non inscrit (bénévole ou élève) _je veux_ créer un compte _afin_ d'utiliser les services proposés par le site web.
+* #### _En tant que_ visiteur non inscrit (bénévole ou élève), _je veux_ créer un compte _afin_ d'utiliser les services proposés par le site web.
 
    **Critères d'acceptation :** **Étant donné que** je suis un visiteur non inscrit, **lorsque** je remplis et envois le formulaire d'inscription avec des données valides, **alors** mon compte utilisateur est créé.
 
