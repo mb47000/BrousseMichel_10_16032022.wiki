@@ -8,5 +8,6 @@ Projet Learn@Home, Définition des besoins client
 ## Maquette
 
 ## Kanban
+[Github Kanban](https://github.com/mb47000/BrousseMichel_10_16032022/projects/1)
 
 
