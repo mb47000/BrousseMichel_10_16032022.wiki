@@ -1,7 +1,11 @@
-# Projet Learn@Home DOCUMENTATION
+# Projet Learn@Home, Définition des besoins client
 
-## Définition des besoins client
-1. Diagrammes de cas d'usage
+## Diagrammes de cas d'usage
 
+## User stories
+
+## Maquette
+
+## Kanban
 
 
