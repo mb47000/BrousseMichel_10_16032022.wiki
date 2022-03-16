@@ -14,6 +14,6 @@
 * #### _En tant qu_'utilisateur inscrit, _je veux_ réinitialiser mon mot de passe _afin_ de pouvoir récupérer l'accès à mon espace personnel si je perds mon mot de passe.
 
    **Critères d'acceptation :** **Étant donné que** je suis un utilisateur inscrit, **lorsque** j'oublie ou perds mon mot de passe, **alors** je dois pouvoir réinitialiser mon mot de passe et me reconnecter avec.
-
+***
 
 ## Dashboard
