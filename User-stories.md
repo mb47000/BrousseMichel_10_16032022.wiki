@@ -31,7 +31,17 @@
 
 ## Chat
 
-* #### _En tant qu_'utilisateur connecté, sur la page dashboard, _je veux_ pouvoir visualiser les tâches qui me concernent _afin_ d'avoir une vue d'ensemble des tâches que j'ai à traiter.
+* #### _En tant qu_'utilisateur connecté, sur la page chat, _je veux_ pouvoir visualiser la liste de mes conversations avec mes contacts _afin_ d'interagir avec.
 
-   **Critères d'acceptation :** **Étant donné que** je suis un utilisateur connecté, **lorsque** je me rends sur la page du dashboard, **alors** une section to-do contenant le récapitulatif des tâches issu de la page de gestion des tâches est présente.
+   **Critères d'acceptation :** **Étant donné que** je suis un utilisateur connecté, **lorsque** je me rends sur la page du chat, **alors** une section contenant la liste de mes conversations ouverte avec mes contacts s'affiche.
+***
+
+* #### _En tant qu_'utilisateur connecté, sur la page chat, _je veux_ pouvoir ajouter un contact _afin_ de communiquer avec.
+
+   **Critères d'acceptation :** **Étant donné que** je suis un utilisateur connecté sur la page de chat, **lorsque** je clique sur le bouton pour ajouter un contact et que je rentre le pseudo d'un autre utilisateur dans la modale d'ajout de contact, **alors** une nouvelle conversation avec ce contact s'ajoute à la liste de mes conversations.
+***
+
+* #### _En tant qu_'utilisateur connecté, sur la page chat, _je veux_ pouvoir supprimer un contact _afin_ de le sortir de ma liste des conversations.
+
+   **Critères d'acceptation :** **Étant donné que** je suis un utilisateur connecté sur la page de chat, **lorsque** je clique sur le bouton pour supprimer un contact, **alors** la conversation avec ce contact est retirée de la liste de mes conversations.
 ***
