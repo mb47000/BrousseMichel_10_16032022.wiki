@@ -41,7 +41,17 @@
    **Critères d'acceptation :** **Étant donné que** je suis un utilisateur connecté sur la page de chat, **lorsque** je clique sur le bouton pour ajouter un contact et que je rentre le pseudo d'un autre utilisateur dans la modale d'ajout de contact, **alors** une nouvelle conversation avec ce contact s'ajoute à la liste de mes conversations.
 ***
 
-* #### _En tant qu_'utilisateur connecté, sur la page chat, _je veux_ pouvoir supprimer un contact _afin_ de le sortir de ma liste des conversations.
+* #### _En tant qu_'utilisateur connecté, sur la page chat, _je veux_ pouvoir supprimer un contact _afin_ d'arrêter de communiquer avec.
 
    **Critères d'acceptation :** **Étant donné que** je suis un utilisateur connecté sur la page de chat, **lorsque** je clique sur le bouton pour supprimer un contact, **alors** la conversation avec ce contact est retirée de la liste de mes conversations.
+***
+
+* #### _En tant qu_'utilisateur connecté, sur la page chat, _je veux_ pouvoir ouvrir une conversation _afin_ de visualiser celle-ci.
+
+   **Critères d'acceptation :** **Étant donné que** je suis un utilisateur connecté sur la page de chat, **lorsque** je clique sur un des contacts de la liste des conversations, **alors** la conversation avec ce contact contenant l'historique des messages s'affiche.
+***
+
+* #### _En tant qu_'utilisateur connecté, sur la page chat, avec une conversation ouverte, _je veux_ pouvoir envoyer un message _afin_ de communiquer avec mon contact.
+
+   **Critères d'acceptation :** **Étant donné que** je suis un utilisateur connecté sur la page de chat et qu'une conversation est ouverte, **lorsque** je remplis le champ message de la conversation et que je valide l'envoi, **alors** le message et envoyé à mon contact et il est ajouté à l'historique de la conversation.
 ***
