@@ -46,7 +46,7 @@
    **Critères d'acceptation :** **Étant donné que** je suis un utilisateur connecté sur la page de chat, **lorsque** je clique sur le bouton pour supprimer un contact, **alors** la conversation avec ce contact est retirée de la liste de mes conversations.
 ***
 
-* #### _En tant qu_'utilisateur connecté, sur la page chat, _je veux_ pouvoir ouvrir une conversation _afin_ de visualiser celle-ci.
+* #### _En tant qu_'utilisateur connecté, sur la page chat, _je veux_ pouvoir ouvrir une conversation _afin_ de pouvoir en visualiser l'intégralité.
 
    **Critères d'acceptation :** **Étant donné que** je suis un utilisateur connecté sur la page de chat, **lorsque** je clique sur un des contacts de la liste des conversations, **alors** la conversation avec ce contact contenant l'historique des messages s'affiche.
 ***
