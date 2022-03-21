@@ -46,12 +46,19 @@
    **Critères d'acceptation :** **Étant donné que** je suis un utilisateur connecté sur la page de chat, **lorsque** je clique sur le bouton pour supprimer un contact, **alors** la conversation avec ce contact est retirée de la liste de mes conversations.
 ***
 
-* #### _En tant qu_'utilisateur connecté, sur la page chat, _je veux_ pouvoir ouvrir une conversation _afin_ de pouvoir en visualiser l'intégralité.
+* #### _En tant qu_'utilisateur connecté, sur la page chat, _je veux_ pouvoir ouvrir une conversation _afin_ de pouvoir en visualiser l'historique.
 
-   **Critères d'acceptation :** **Étant donné que** je suis un utilisateur connecté sur la page de chat, **lorsque** je clique sur un des contacts de la liste des conversations, **alors** la conversation avec ce contact contenant l'historique des messages s'affiche.
+   **Critères d'acceptation :** **Étant donné que** je suis un utilisateur connecté sur la page de chat, **lorsque** je clique sur un des contacts de la liste des conversations, **alors** la conversation avec ce contact contenant l'historique des messages horodaté s'affiche.
 ***
 
 * #### _En tant qu_'utilisateur connecté, sur la page chat, avec une conversation ouverte, _je veux_ pouvoir envoyer un message _afin_ de communiquer avec mon contact.
 
    **Critères d'acceptation :** **Étant donné que** je suis un utilisateur connecté sur la page de chat et qu'une conversation est ouverte, **lorsque** je remplis le champ message de la conversation et que je valide l'envoi, **alors** le message et envoyé à mon contact et il est ajouté à l'historique de la conversation.
+***
+
+## Chat
+
+* #### _En tant qu_'utilisateur connecté, sur la page chat, _je veux_ pouvoir visualiser la liste de mes conversations avec mes contacts _afin_ d'interagir avec.
+
+   **Critères d'acceptation :** **Étant donné que** je suis un utilisateur connecté, **lorsque** je me rends sur la page du chat, **alors** une section contenant la liste de mes conversations ouverte avec mes contacts s'affiche.
 ***
