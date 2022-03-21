@@ -14,7 +14,12 @@
 
 ## Dashboard
 
-* #### _En tant qu_'utilisateur connecté, sur la page dashboard, _je veux_ pouvoir visualiser les tâches qui me concernent _afin_ d'avoir une vue d'ensemble des tâches que j'ai à effectuer.
+* #### _En tant qu_'utilisateur connecté, sur la page dashboard, _je veux_ pouvoir visualiser les tâches qui me concernent _afin_ d'avoir une vue d'ensemble des tâches que j'ai à traiter.
 
    **Critères d'acceptation :** **Étant donné que** je suis un utilisateur connecté, **lorsque** je me rends sur la page du dashboard, **alors** une section to-do contenant le récapitulatif des tâches issu de la page de gestion des tâches est présente.
+***
+
+* #### _En tant qu_'utilisateur connecté, sur la page dashboard, _je veux_ pouvoir visualiser la liste des événements à venir qui me concernent _afin_ d'avoir une vue d'ensemble des événements à venir et pouvoir m'organiser en fonction.
+
+   **Critères d'acceptation :** **Étant donné que** je suis un utilisateur connecté, **lorsque** je me rends sur la page du dashboard, **alors** une section contenant la liste des événements à venir issue de la page calendrier est présente.
 ***
