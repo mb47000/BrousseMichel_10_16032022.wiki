@@ -14,7 +14,7 @@
 
 ## Dashboard
 
-* #### _En tant qu_'utilisateur connecté, _je veux_ me connecter _afin_ d'accéder à mon espace personnel et utiliser les services proposés par le site web.
+* #### _En tant qu_'utilisateur connecté, sur la page dashboard, _je veux_ pouvoir visualiser les tâches qui me concernent _afin_ d'avoir une vue d'ensemble des tâches que j'ai à effectuer.
 
-   **Critères d'acceptation :** **Étant donné que** je suis un utilisateur inscrit, **lorsque** je remplis et envois le formulaire de connexion avec mes données valides, **alors** je dois accéder à mon espace utilisateur.
+   **Critères d'acceptation :** **Étant donné que** je suis un utilisateur connecté, **lorsque** je me rends sur la page du dashboard, **alors** une section to-do contenant le récapitulatif des tâches issu de la page de gestion des tâches est présente.
 ***
