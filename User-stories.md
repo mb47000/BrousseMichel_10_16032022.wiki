@@ -23,3 +23,8 @@
 
    **Critères d'acceptation :** **Étant donné que** je suis un utilisateur connecté, **lorsque** je me rends sur la page du dashboard, **alors** une section contenant la liste des événements à venir issue de la page calendrier est présente.
 ***
+
+* #### _En tant qu_'utilisateur connecté, sur la page dashboard, _je veux_ être notifié du nombre de messages non lu _afin_ de pouvoir les lires dans les meilleurs délais.
+
+   **Critères d'acceptation :** **Étant donné que** je suis un utilisateur connecté, **lorsque** je me rends sur la page du dashboard, **alors** une section contenant un compteur de message non lu est présent.
+***
