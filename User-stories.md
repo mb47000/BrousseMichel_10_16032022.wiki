@@ -58,7 +58,12 @@
 
 ## Calendrier
 
-* #### _En tant qu_'utilisateur connecté, sur la page chat, _je veux_ pouvoir visualiser la liste de mes conversations avec mes contacts _afin_ d'interagir avec.
+* #### _En tant qu_'utilisateur connecté, sur la page calendrier, _je veux_ pouvoir visualiser mes événements et rendez-vous à venir _afin_ d'organiser mon emploi du temps.
 
-   **Critères d'acceptation :** **Étant donné que** je suis un utilisateur connecté, **lorsque** je me rends sur la page du chat, **alors** une section contenant la liste de mes conversations ouverte avec mes contacts s'affiche.
+   **Critères d'acceptation :** **Étant donné que** je suis un utilisateur connecté, **lorsque** je me rends sur la page du calendrier, **alors** une section contenant le calendrier de mes événements et échéance à venir est présent.
+***
+
+* #### _En tant qu_'utilisateur bénévole connecté, sur la page calendrier, _je veux_ pouvoir assigner des événements et rendez-vous avec mes élèves _afin_ d'organiser leurs suivi.
+
+   **Critères d'acceptation :** **Étant donné que** je suis un utilisateur bénévole connecté, sur la page calendrier, **lorsque** je clique sur le bouton pour ajouter un événement dans le calendrier, **alors** un formulaire me permet de sélectionner un de mes élèves et de choisir une date et une heure pour un événement/rendez-vous.
 ***
