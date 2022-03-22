@@ -5,4 +5,4 @@
 ![](https://i.postimg.cc/D0JS37xm/Capture-d-cran-de-2022-03-16-16-39-31.png)
 
 ## Tableau de bord
-![](https://i.postimg.cc/4dCgVFdm/Capture-d-cran-de-2022-03-21-14-32-31.png)
+![](https://i.postimg.cc/3JyTnT2N/Capture-d-cran-de-2022-03-22-16-19-38.png)
