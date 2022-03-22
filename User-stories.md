@@ -67,3 +67,16 @@
 
    **Critères d'acceptation :** **Étant donné que** je suis un utilisateur bénévole connecté, sur la page calendrier, **lorsque** je clique sur le bouton pour ajouter un événement dans le calendrier, **alors** un formulaire me permet de sélectionner un de mes élèves et de choisir une date et une heure pour un événement/rendez-vous.
 ***
+
+## Tâches
+
+* #### _En tant qu_'utilisateur connecté, sur la page tâche, _je veux_ pouvoir créer des tâches pour moi-même _afin_ d'organiser mon travail. 
+
+   **Critères d'acceptation :** **Étant donné que** je suis un utilisateur connecté, sur la page des tâches, **lorsque** je clique sur le bouton pour ajouter une tâche et que je la valide après avoir rempli le champ pour celle-ci, **alors** cette tache est ajoutée à ma liste to-do.
+***
+
+* #### _En tant qu_'utilisateur bénévole connecté, sur la page tâche, _je veux_ pouvoir attribuer des tâches à mes élèves _afin_ de définir des objectifs pour leurs suivi. 
+
+   **Critères d'acceptation :** **Étant donné que** je suis un utilisateur bénévole connecté, sur la page des tâches, **lorsque** je clique sur le bouton pour ajouter une tâche et que je la valide après avoir rempli le champ descriptif et sélectionne un élève à qui l'attribuer, **alors** cette tache est ajoutée à la liste to-do de l'élève concerné. 
+***
+
