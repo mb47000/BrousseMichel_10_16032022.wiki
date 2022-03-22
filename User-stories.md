@@ -56,7 +56,7 @@
    **Critères d'acceptation :** **Étant donné que** je suis un utilisateur connecté sur la page de chat et qu'une conversation est ouverte, **lorsque** je remplis le champ message de la conversation et que je valide l'envoi, **alors** le message et envoyé à mon contact et il est ajouté à l'historique de la conversation.
 ***
 
-## Chat
+## Calendrier
 
 * #### _En tant qu_'utilisateur connecté, sur la page chat, _je veux_ pouvoir visualiser la liste de mes conversations avec mes contacts _afin_ d'interagir avec.
 
