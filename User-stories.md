@@ -56,6 +56,11 @@
    **Critères d'acceptation :** **Étant donné que** je suis un utilisateur connecté sur la page de chat et qu'une conversation est ouverte, **lorsque** je remplis le champ message de la conversation et que je valide l'envoi, **alors** le message et envoyé à mon contact et il est ajouté à l'historique de la conversation.
 ***
 
+* #### _En tant qu_'utilisateur connecté, sur la page chat, avec une conversation ouverte, _je veux_ savoir si le message a été vu par le destinataire _afin_ d'accuser de la bonne réception du message.
+
+   **Critères d'acceptation :** **Étant donné que** je suis un utilisateur connecté sur la page de chat et qu'une conversation est ouverte, **lorsque** je regarde le dernier message que j'ai envoyé, **alors** un indicateur visuel type chevron ou double chevron m'informe si le message a été lu.
+***
+
 ## Calendrier
 
 * #### _En tant qu_'utilisateur connecté, sur la page calendrier, _je veux_ pouvoir visualiser mes événements et rendez-vous à venir _afin_ d'organiser mon emploi du temps.
@@ -68,6 +73,16 @@
    **Critères d'acceptation :** **Étant donné que** je suis un utilisateur bénévole connecté, sur la page calendrier, **lorsque** je clique sur le bouton pour ajouter un événement dans le calendrier, **alors** un formulaire me permet de sélectionner un de mes élèves et de choisir une date et une heure pour un événement/rendez-vous.
 ***
 
+* #### _En tant qu_'utilisateur connecté, sur la page calendrier, _je veux_ pouvoir créer des événements et rendez-vous pour moi-même _afin_ de m'organiser.
+
+   **Critères d'acceptation :** **Étant donné que** je suis un utilisateur connecté, sur la page calendrier, **lorsque** je clique sur le bouton pour ajouter un événement dans le calendrier et que je valide après avoir rempli le formulaire pour celui-ci, **alors** un évenement et rajouté à mon calendrier.
+***
+
+* #### _En tant qu_'utilisateur connecté, sur la page calendrier, _je veux_ pouvoir éditer ou supprimer des événements et rendez-vous _afin_ de mettre à jour mon emploi du temps.
+
+   **Critères d'acceptation :** **Étant donné que** je suis un utilisateur connecté, sur la page calendrier, **lorsque** je clique sur un événement dans le calendrier, **alors** une modale du détail de l'événement s'ouvre avec la possibilité de modifier les différents champs et de les enregistrer ou de supprimer cet événement à l'aide d'un bouton de suppression.
+***
+
 ## Tâches
 
 * #### _En tant qu_'utilisateur connecté, sur la page tâche, _je veux_ pouvoir créer des tâches pour moi-même _afin_ d'organiser mon travail. 
@@ -78,5 +93,10 @@
 * #### _En tant qu_'utilisateur bénévole connecté, sur la page tâche, _je veux_ pouvoir attribuer des tâches à mes élèves _afin_ de définir des objectifs pour leurs suivi. 
 
    **Critères d'acceptation :** **Étant donné que** je suis un utilisateur bénévole connecté, sur la page des tâches, **lorsque** je clique sur le bouton pour ajouter une tâche et que je la valide après avoir rempli le champ descriptif et sélectionne un élève à qui l'attribuer, **alors** cette tache est ajoutée à la liste to-do de l'élève concerné. 
+***
+
+* #### _En tant qu_'utilisateur connecté, sur la page tâche, _je veux_ pouvoir éditer ou supprimer des tâches _afin_ de mettre à jour mon travail.
+
+   **Critères d'acceptation :** **Étant donné que** je suis un utilisateur connecté, sur la page tâche, **lorsque** je clique sur une tâche de ma liste, **alors** une modale du détail de la tâche s'ouvre avec la possibilité de modifier les différents champs et de les enregistrer ou de supprimer cette tâche à l'aide d'un bouton de suppression.
 ***
 
