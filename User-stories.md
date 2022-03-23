@@ -48,7 +48,7 @@
 
 * #### _En tant qu_'utilisateur connecté, sur la page chat, _je veux_ pouvoir ouvrir une conversation _afin_ de pouvoir en visualiser l'historique.
 
-   **Critères d'acceptation :** **Étant donné que** je suis un utilisateur connecté sur la page de chat, **lorsque** je clique sur un des contacts de la liste des conversations, **alors** la conversation avec ce contact contenant l'historique des messages horodaté s'affiche.
+   **Critères d'acceptation :** **Étant donné que** je suis un utilisateur connecté sur la page de chat, **lorsque** je clique sur un des contacts de la liste des conversations, **alors** la conversation avec ce contact contenant l'historique des messages horodaté s'affiche, avec la photo de profil de l'expéditeur à côté de chaque message.
 ***
 
 * #### _En tant qu_'utilisateur connecté, sur la page chat, avec une conversation ouverte, _je veux_ pouvoir envoyer un message _afin_ de communiquer avec mon contact.
